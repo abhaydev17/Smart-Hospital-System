@@ -1,0 +1,11 @@
+127.0.0.1 - - [17/Dec/2025:15:15:57 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [17/Dec/2025:15:15:58 +0530] "GET /hospital_management_system/ HTTP/1.1" 200 15045
+0:0:0:0:0:0:0:1 - - [17/Dec/2025:15:15:58 +0530] "GET /hospital_management_system/img/22.jpg HTTP/1.1" 200 15196891
+0:0:0:0:0:0:0:1 - - [17/Dec/2025:15:15:58 +0530] "GET /hospital_management_system/img/102.jpg HTTP/1.1" 200 1458506
+0:0:0:0:0:0:0:1 - - [17/Dec/2025:15:15:58 +0530] "GET /hospital_management_system/img/black1.jpg HTTP/1.1" 200 1248935
+0:0:0:0:0:0:0:1 - - [17/Dec/2025:15:15:58 +0530] "GET /hospital_management_system/img/doctor3.jpg HTTP/1.1" 200 28979
+0:0:0:0:0:0:0:1 - - [17/Dec/2025:15:15:58 +0530] "GET /hospital_management_system/img/doctor4.jpg HTTP/1.1" 200 34080
+0:0:0:0:0:0:0:1 - - [17/Dec/2025:15:15:58 +0530] "GET /hospital_management_system/img/doctor5.jpg HTTP/1.1" 200 164489
+0:0:0:0:0:0:0:1 - - [17/Dec/2025:15:15:58 +0530] "GET /hospital_management_system/img/hos3.jpg HTTP/1.1" 200 16396
+0:0:0:0:0:0:0:1 - - [17/Dec/2025:15:15:58 +0530] "GET /hospital_management_system/img/doctor1.avif HTTP/1.1" 200 21288
+0:0:0:0:0:0:0:1 - - [17/Dec/2025:15:15:58 +0530] "GET /favicon.ico HTTP/1.1" 404 762

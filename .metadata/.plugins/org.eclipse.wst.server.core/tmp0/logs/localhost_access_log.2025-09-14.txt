@@ -1,0 +1,12 @@
+127.0.0.1 - - [14/Sep/2025:17:18:16 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:17:18:18 +0530] "GET /hospital_management_system/ HTTP/1.1" 200 13470
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:17:18:18 +0530] "GET /hospital_management_system/img/102.jpg HTTP/1.1" 200 1458506
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:17:18:18 +0530] "GET /hospital_management_system/img/101.jpg HTTP/1.1" 200 2925052
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:17:18:18 +0530] "GET /hospital_management_system/img/103.jpg HTTP/1.1" 200 323452
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:17:18:18 +0530] "GET /hospital_management_system/img/hos3.jpg HTTP/1.1" 200 16396
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:17:18:18 +0530] "GET /hospital_management_system/img/doctor4.jpg HTTP/1.1" 200 34080
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:17:18:18 +0530] "GET /hospital_management_system/img/doctor5.jpg HTTP/1.1" 200 164489
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:17:18:18 +0530] "GET /hospital_management_system/img/doctor3.jpg HTTP/1.1" 200 28979
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:17:18:18 +0530] "GET /hospital_management_system/img/doctor1.avif HTTP/1.1" 200 21288
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:17:18:19 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:17:22:33 +0530] "GET /hospital_management_system/admin_login.jsp HTTP/1.1" 200 4941
